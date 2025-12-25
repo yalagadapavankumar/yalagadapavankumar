@@ -26,6 +26,6 @@ I am a low-level software developer obsessed with understanding the "magic" betw
 ## Connect with me
 
 - **LinkedIn:** [linkedin.com](https://www.linkedin.com/in/pavankumaryalagada)
-- **Email:** [Gmail](pavankumaryalagada@gmail.com)
+- **Email:** [Gmail](mailto:pavankumaryalagada@gmail.com)
 
 *"To understand a system, you must build it from the ground up."*
