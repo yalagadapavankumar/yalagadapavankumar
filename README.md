@@ -10,7 +10,7 @@ I am a low-level software developer obsessed with understanding the "magic" betw
 ## Featured Project: One Piece
 
 *A custom-built, 32-bit x86 monolithic kernel developed from scratch.*
-
+- Real Mode -> Protected Mode -> Long Mode
 - **Bootloader:** Custom x86 assembly bootloader recognized by BIOS.
 - **Memory:** Implemented physical memory manager and basic paging.
 - **Multitasking:** Designed a round-robin scheduler with hardware context switching.
